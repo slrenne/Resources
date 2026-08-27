@@ -27,6 +27,7 @@ Tools and examples for moving from model ideas to useful analysis.
 - [Birthdays case study](https://users.aalto.fi/~ave/casestudies/Birthdays/birthdays.html) — a compact applied example.
 - [McElreath’s workflow video](https://youtu.be/oHWNexYPFTY?si=DPIN-00f9kNR8wGL&t=1259) — workflow discussed from a practical modeling perspective.
 - [Slides](http://talmo.uk/2024/slides/mcelreath.pdf) — companion slides for the talk above.
+- And finally the [book]{https://users.aalto.fi/~ave/Bayesian-Workflow.pdf}.
 
 ## Causal inference and modeling
 
